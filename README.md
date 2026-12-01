@@ -11,12 +11,32 @@
 </p>
 
 <p align="center">
-  <a href="https://play.mudvault.org"><b>▶ Play in your browser</b></a> &nbsp;·&nbsp;
-  <a href="#download"><b>Download</b></a> &nbsp;·&nbsp;
-  <a href="https://mudforge.org"><b>mudforge.org</b></a> &nbsp;·&nbsp;
-  <a href="https://mudforge.org/app.html#/docs"><b>Docs</b></a> &nbsp;·&nbsp;
-  <a href="https://mudforge.org/app.html#/changelog"><b>Changelog</b></a> &nbsp;·&nbsp;
-  <a href="https://discord.gg/anPQp5sdKF"><b>Discord</b></a>
+  <a href="https://play.mudvault.org"><img src="media/badges/play.webp" height="48" alt="Play in your browser" /></a>
+  <a href="#download"><img src="media/badges/download.webp" height="48" alt="Download" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Coffee-Nerd/MudForge/releases/latest/download/MudForge_x64-setup.exe"><img src="media/badges/windows.webp" height="38" alt="Download for Windows" /></a>
+  <a href="#download"><img src="media/badges/macos.webp" height="38" alt="macOS downloads" /></a>
+  <a href="#download"><img src="media/badges/linux.webp" height="38" alt="Linux downloads" /></a>
+  <a href="https://apps.apple.com/us/app/mudforge/id6758458444"><img src="media/badges/ios.webp" height="38" alt="iPhone and iPad, on the App Store" /></a>
+  <a href="https://github.com/Coffee-Nerd/MudForge/releases/download/android/MudForge.apk"><img src="media/badges/android.webp" height="38" alt="Download for Android" /></a>
+</p>
+
+<p align="center">
+  <a href="https://mudforge.org"><img src="media/badges/site.webp" height="32" alt="mudforge.org" /></a>
+  <a href="https://mudforge.org/app.html#/docs"><img src="media/badges/docs.webp" height="32" alt="Documentation" /></a>
+  <a href="https://mudforge.org/studio"><img src="media/badges/studio.webp" height="32" alt="Plugin Studio" /></a>
+  <a href="https://mudforge.org/app.html#/changelog"><img src="media/badges/changelog.webp" height="32" alt="Changelog" /></a>
+  <a href="https://discord.gg/anPQp5sdKF"><img src="media/badges/discord.webp" height="32" alt="Discord" /></a>
+</p>
+
+<p align="center">
+  <img src="media/badges/free.webp" height="26" alt="Price: free, no ads" />
+  <img src="media/badges/account.webp" height="26" alt="Account: not needed" />
+  <img src="media/badges/lua.webp" height="26" alt="Scripting: Lua" />
+  <img src="media/badges/rust.webp" height="26" alt="Core: Rust" />
+  <img src="media/badges/access.webp" height="26" alt="Screen readers: built in" />
 </p>
 
 <p align="center">
@@ -215,6 +235,18 @@ Download the APK, allow installs from your browser once, then tap Install. Updat
 
 ## Support MudForge
 
-Servers, app stores, build machines, and the storage and backups behind MudVault Sync all cost money every month. If MudForge has earned a place in your game, you can help keep it running: [monthly on Patreon](https://www.patreon.com/cw/MudVault) or [once with PayPal](https://www.paypal.com/donate/?hosted_button_id=YTGYYZJNWFBRY). Every feature stays free for everyone.
+**MudForge costs at least $157 a month.** We do our best to keep everything free and ad-free. Servers, app stores, build machines, services like Supabase and GitHub, and the storage and backups behind MudVault Sync all cost money every month, and that figure is the minimum. If MudForge has earned a place in your game, you can help keep it running. We are grateful for every contribution.
+
+<p align="center">
+  <a href="https://www.patreon.com/cw/MudVault"><img src="media/badges/patreon.webp" height="38" alt="Give monthly on Patreon" /></a>
+  <a href="https://www.paypal.com/donate/?hosted_button_id=YTGYYZJNWFBRY"><img src="media/badges/paypal.webp" height="38" alt="Give once with PayPal" /></a>
+</p>
+
+| Monthly | What you get |
+|---|---|
+| **$5 or more** | **Supporter badge:** a supporter badge on your MUD's MudVault listing, and a supporter role in our Discord |
+| **$20 or more** | **Featured status:** your MUD featured on MudVault's Sponsors tab, and a supporter role in our Discord |
+
+Donations go to MudVault, the team that makes MudForge. Every feature stays free for everyone. Once you are a supporter, [join our Discord](https://discord.gg/r6kM56YrEV) to claim your badge.
 
 <p align="center"><sub>© MudVault</sub></p>

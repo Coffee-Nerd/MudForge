@@ -170,7 +170,7 @@ Use the screen reader you already know, or have MudForge read the game itself. N
 
 ## The rest of the toolbox
 
-| | |
+| Feature | What you get |
 |---|---|
 | **Triggers, aliases, timers, macros** | Regex and multi-line triggers that highlight, recolour, substitute, gag, send a command or run a script. Right-click any line to build one |
 | **Several worlds at once** | Tabs with unread counts, <kbd>Ctrl</kbd> <kbd>1</kbd>–<kbd>9</kbd> to jump, and a workspace overview of every session |
